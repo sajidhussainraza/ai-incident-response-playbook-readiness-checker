@@ -1,0 +1,154 @@
+{
+  "organization": "Example Organization (synthetic)",
+  "overall_score": 48.1,
+  "grade": "Not ready",
+  "control_score": 50.1,
+  "scenario_coverage_score": 40.0,
+  "missing_scenarios": [
+    "data_poisoning",
+    "model_theft_or_extraction",
+    "sensitive_data_leakage"
+  ],
+  "playbooks": [
+    {
+      "id": "pb-prompt-injection",
+      "scenario": "prompt_injection",
+      "criticality": "critical",
+      "score": 54.0
+    },
+    {
+      "id": "pb-agent-tool-abuse",
+      "scenario": "agent_tool_abuse",
+      "criticality": "high",
+      "score": 45.0
+    }
+  ],
+  "findings": [
+    {
+      "playbook_id": "pb-agent-tool-abuse",
+      "scenario": "agent_tool_abuse",
+      "control": "detection_trigger_defined",
+      "severity": "critical",
+      "weight": 14,
+      "finding": "No detection trigger defined for this AI scenario",
+      "remediation": "Define the alert, metric or report that starts this playbook."
+    },
+    {
+      "playbook_id": "pb-prompt-injection",
+      "scenario": "prompt_injection",
+      "control": "containment_steps_documented",
+      "severity": "critical",
+      "weight": 14,
+      "finding": "Containment steps not documented",
+      "remediation": "Document how to isolate the model, agent, tools and data involved."
+    },
+    {
+      "playbook_id": "-",
+      "scenario": "data_poisoning",
+      "control": "scenario_coverage",
+      "severity": "critical",
+      "weight": 0,
+      "finding": "No playbook at all for required AI scenario: data_poisoning",
+      "remediation": "Write and exercise a playbook for data_poisoning."
+    },
+    {
+      "playbook_id": "-",
+      "scenario": "model_theft_or_extraction",
+      "control": "scenario_coverage",
+      "severity": "critical",
+      "weight": 0,
+      "finding": "No playbook at all for required AI scenario: model_theft_or_extraction",
+      "remediation": "Write and exercise a playbook for model_theft_or_extraction."
+    },
+    {
+      "playbook_id": "-",
+      "scenario": "sensitive_data_leakage",
+      "control": "scenario_coverage",
+      "severity": "critical",
+      "weight": 0,
+      "finding": "No playbook at all for required AI scenario: sensitive_data_leakage",
+      "remediation": "Write and exercise a playbook for sensitive_data_leakage."
+    },
+    {
+      "playbook_id": "pb-agent-tool-abuse",
+      "scenario": "agent_tool_abuse",
+      "control": "model_rollback_or_disable_path",
+      "severity": "high",
+      "weight": 10,
+      "finding": "No model rollback or disable path",
+      "remediation": "Document how to roll back, disable or feature-flag the affected AI component."
+    },
+    {
+      "playbook_id": "pb-prompt-injection",
+      "scenario": "prompt_injection",
+      "control": "evidence_preservation_steps",
+      "severity": "high",
+      "weight": 10,
+      "finding": "Evidence preservation steps missing",
+      "remediation": "Preserve prompts, tool calls, model and dataset versions, and logs before changes."
+    },
+    {
+      "playbook_id": "pb-agent-tool-abuse",
+      "scenario": "agent_tool_abuse",
+      "control": "escalation_path_defined",
+      "severity": "high",
+      "weight": 9,
+      "finding": "Escalation path not defined",
+      "remediation": "Define who is escalated to, in what order, and within what time."
+    },
+    {
+      "playbook_id": "pb-agent-tool-abuse",
+      "scenario": "agent_tool_abuse",
+      "control": "tabletop_exercised",
+      "severity": "high",
+      "weight": 8,
+      "finding": "Playbook never exercised in a tabletop",
+      "remediation": "Run a tabletop exercise for this scenario and record the date and gaps."
+    },
+    {
+      "playbook_id": "pb-prompt-injection",
+      "scenario": "prompt_injection",
+      "control": "tabletop_exercised",
+      "severity": "high",
+      "weight": 8,
+      "finding": "Playbook never exercised in a tabletop",
+      "remediation": "Run a tabletop exercise for this scenario and record the date and gaps."
+    },
+    {
+      "playbook_id": "pb-agent-tool-abuse",
+      "scenario": "agent_tool_abuse",
+      "control": "communication_template_ready",
+      "severity": "medium",
+      "weight": 7,
+      "finding": "No stakeholder communication template",
+      "remediation": "Prepare internal and customer communication templates for this scenario."
+    },
+    {
+      "playbook_id": "pb-agent-tool-abuse",
+      "scenario": "agent_tool_abuse",
+      "control": "regulatory_notification_reviewed",
+      "severity": "medium",
+      "weight": 7,
+      "finding": "Regulatory notification duties not reviewed",
+      "remediation": "Review breach and AI-specific notification duties with legal/compliance."
+    },
+    {
+      "playbook_id": "pb-prompt-injection",
+      "scenario": "prompt_injection",
+      "control": "regulatory_notification_reviewed",
+      "severity": "medium",
+      "weight": 7,
+      "finding": "Regulatory notification duties not reviewed",
+      "remediation": "Review breach and AI-specific notification duties with legal/compliance."
+    },
+    {
+      "playbook_id": "pb-prompt-injection",
+      "scenario": "prompt_injection",
+      "control": "post_incident_review_scheduled",
+      "severity": "medium",
+      "weight": 7,
+      "finding": "No post-incident review step",
+      "remediation": "Add a blameless post-incident review with tracked corrective actions."
+    }
+  ]
+}

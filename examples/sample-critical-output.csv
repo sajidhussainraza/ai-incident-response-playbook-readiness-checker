@@ -1,0 +1,14 @@
+playbook_id,scenario,control,severity,weight,finding,remediation
+pb-prompt-injection,prompt_injection,detection_trigger_defined,critical,14,No detection trigger defined for this AI scenario,"Define the alert, metric or report that starts this playbook."
+pb-prompt-injection,prompt_injection,containment_steps_documented,critical,14,Containment steps not documented,"Document how to isolate the model, agent, tools and data involved."
+-,data_poisoning,scenario_coverage,critical,0,No playbook at all for required AI scenario: data_poisoning,Write and exercise a playbook for data_poisoning.
+-,model_theft_or_extraction,scenario_coverage,critical,0,No playbook at all for required AI scenario: model_theft_or_extraction,Write and exercise a playbook for model_theft_or_extraction.
+-,agent_tool_abuse,scenario_coverage,critical,0,No playbook at all for required AI scenario: agent_tool_abuse,Write and exercise a playbook for agent_tool_abuse.
+-,sensitive_data_leakage,scenario_coverage,critical,0,No playbook at all for required AI scenario: sensitive_data_leakage,Write and exercise a playbook for sensitive_data_leakage.
+pb-prompt-injection,prompt_injection,evidence_preservation_steps,high,10,Evidence preservation steps missing,"Preserve prompts, tool calls, model and dataset versions, and logs before changes."
+pb-prompt-injection,prompt_injection,model_rollback_or_disable_path,high,10,No model rollback or disable path,"Document how to roll back, disable or feature-flag the affected AI component."
+pb-prompt-injection,prompt_injection,escalation_path_defined,high,9,Escalation path not defined,"Define who is escalated to, in what order, and within what time."
+pb-prompt-injection,prompt_injection,tabletop_exercised,high,8,Playbook never exercised in a tabletop,Run a tabletop exercise for this scenario and record the date and gaps.
+pb-prompt-injection,prompt_injection,communication_template_ready,medium,7,No stakeholder communication template,Prepare internal and customer communication templates for this scenario.
+pb-prompt-injection,prompt_injection,regulatory_notification_reviewed,medium,7,Regulatory notification duties not reviewed,Review breach and AI-specific notification duties with legal/compliance.
+pb-prompt-injection,prompt_injection,post_incident_review_scheduled,medium,7,No post-incident review step,Add a blameless post-incident review with tracked corrective actions.

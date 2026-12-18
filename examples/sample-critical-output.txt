@@ -1,0 +1,38 @@
+AI Incident Response Playbook Readiness Checker
+================================================
+Organization: Example Organization (synthetic)
+Overall score: 15.2/100 (Not ready)
+Control score: 14.0/100
+Scenario coverage: 20.0/100
+Missing scenarios: data_poisoning, model_theft_or_extraction, agent_tool_abuse, sensitive_data_leakage
+
+Playbooks:
+  - pb-prompt-injection [prompt_injection, critical]: 14.0/100
+
+Findings (13), ranked:
+  [CRITICAL] pb-prompt-injection (prompt_injection): No detection trigger defined for this AI scenario
+      Fix: Define the alert, metric or report that starts this playbook.
+  [CRITICAL] pb-prompt-injection (prompt_injection): Containment steps not documented
+      Fix: Document how to isolate the model, agent, tools and data involved.
+  [CRITICAL] - (data_poisoning): No playbook at all for required AI scenario: data_poisoning
+      Fix: Write and exercise a playbook for data_poisoning.
+  [CRITICAL] - (model_theft_or_extraction): No playbook at all for required AI scenario: model_theft_or_extraction
+      Fix: Write and exercise a playbook for model_theft_or_extraction.
+  [CRITICAL] - (agent_tool_abuse): No playbook at all for required AI scenario: agent_tool_abuse
+      Fix: Write and exercise a playbook for agent_tool_abuse.
+  [CRITICAL] - (sensitive_data_leakage): No playbook at all for required AI scenario: sensitive_data_leakage
+      Fix: Write and exercise a playbook for sensitive_data_leakage.
+  [HIGH] pb-prompt-injection (prompt_injection): Evidence preservation steps missing
+      Fix: Preserve prompts, tool calls, model and dataset versions, and logs before changes.
+  [HIGH] pb-prompt-injection (prompt_injection): No model rollback or disable path
+      Fix: Document how to roll back, disable or feature-flag the affected AI component.
+  [HIGH] pb-prompt-injection (prompt_injection): Escalation path not defined
+      Fix: Define who is escalated to, in what order, and within what time.
+  [HIGH] pb-prompt-injection (prompt_injection): Playbook never exercised in a tabletop
+      Fix: Run a tabletop exercise for this scenario and record the date and gaps.
+  [MEDIUM] pb-prompt-injection (prompt_injection): No stakeholder communication template
+      Fix: Prepare internal and customer communication templates for this scenario.
+  [MEDIUM] pb-prompt-injection (prompt_injection): Regulatory notification duties not reviewed
+      Fix: Review breach and AI-specific notification duties with legal/compliance.
+  [MEDIUM] pb-prompt-injection (prompt_injection): No post-incident review step
+      Fix: Add a blameless post-incident review with tracked corrective actions.

@@ -1,0 +1,11 @@
+{
+  "organization": "Example Organization (synthetic)",
+  "playbooks": [
+    {
+      "id": "pb-prompt-injection",
+      "scenario": "prompt_injection",
+      "criticality": "critical",
+      "incident_owner_named": true
+    }
+  ]
+}

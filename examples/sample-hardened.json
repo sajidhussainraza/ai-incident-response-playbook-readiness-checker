@@ -1,0 +1,80 @@
+{
+  "organization": "Example Organization (synthetic)",
+  "playbooks": [
+    {
+      "id": "pb-prompt_injection",
+      "scenario": "prompt_injection",
+      "criticality": "critical",
+      "incident_owner_named": true,
+      "detection_trigger_defined": true,
+      "containment_steps_documented": true,
+      "evidence_preservation_steps": true,
+      "model_rollback_or_disable_path": true,
+      "escalation_path_defined": true,
+      "tabletop_exercised": true,
+      "communication_template_ready": true,
+      "regulatory_notification_reviewed": true,
+      "post_incident_review_scheduled": true
+    },
+    {
+      "id": "pb-data_poisoning",
+      "scenario": "data_poisoning",
+      "criticality": "critical",
+      "incident_owner_named": true,
+      "detection_trigger_defined": true,
+      "containment_steps_documented": true,
+      "evidence_preservation_steps": true,
+      "model_rollback_or_disable_path": true,
+      "escalation_path_defined": true,
+      "tabletop_exercised": true,
+      "communication_template_ready": true,
+      "regulatory_notification_reviewed": true,
+      "post_incident_review_scheduled": true
+    },
+    {
+      "id": "pb-model_theft_or_extraction",
+      "scenario": "model_theft_or_extraction",
+      "criticality": "critical",
+      "incident_owner_named": true,
+      "detection_trigger_defined": true,
+      "containment_steps_documented": true,
+      "evidence_preservation_steps": true,
+      "model_rollback_or_disable_path": true,
+      "escalation_path_defined": true,
+      "tabletop_exercised": true,
+      "communication_template_ready": true,
+      "regulatory_notification_reviewed": true,
+      "post_incident_review_scheduled": true
+    },
+    {
+      "id": "pb-agent_tool_abuse",
+      "scenario": "agent_tool_abuse",
+      "criticality": "critical",
+      "incident_owner_named": true,
+      "detection_trigger_defined": true,
+      "containment_steps_documented": true,
+      "evidence_preservation_steps": true,
+      "model_rollback_or_disable_path": true,
+      "escalation_path_defined": true,
+      "tabletop_exercised": true,
+      "communication_template_ready": true,
+      "regulatory_notification_reviewed": true,
+      "post_incident_review_scheduled": true
+    },
+    {
+      "id": "pb-sensitive_data_leakage",
+      "scenario": "sensitive_data_leakage",
+      "criticality": "critical",
+      "incident_owner_named": true,
+      "detection_trigger_defined": true,
+      "containment_steps_documented": true,
+      "evidence_preservation_steps": true,
+      "model_rollback_or_disable_path": true,
+      "escalation_path_defined": true,
+      "tabletop_exercised": true,
+      "communication_template_ready": true,
+      "regulatory_notification_reviewed": true,
+      "post_incident_review_scheduled": true
+    }
+  ]
+}

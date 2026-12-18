@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization (synthetic)",
+  "overall_score": 100.0,
+  "grade": "Ready",
+  "control_score": 100.0,
+  "scenario_coverage_score": 100.0,
+  "missing_scenarios": [],
+  "playbooks": [
+    {
+      "id": "pb-prompt_injection",
+      "scenario": "prompt_injection",
+      "criticality": "critical",
+      "score": 100.0
+    },
+    {
+      "id": "pb-data_poisoning",
+      "scenario": "data_poisoning",
+      "criticality": "critical",
+      "score": 100.0
+    },
+    {
+      "id": "pb-model_theft_or_extraction",
+      "scenario": "model_theft_or_extraction",
+      "criticality": "critical",
+      "score": 100.0
+    },
+    {
+      "id": "pb-agent_tool_abuse",
+      "scenario": "agent_tool_abuse",
+      "criticality": "critical",
+      "score": 100.0
+    },
+    {
+      "id": "pb-sensitive_data_leakage",
+      "scenario": "sensitive_data_leakage",
+      "criticality": "critical",
+      "score": 100.0
+    }
+  ],
+  "findings": []
+}

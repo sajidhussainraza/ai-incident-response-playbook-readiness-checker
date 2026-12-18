@@ -1,0 +1,16 @@
+AI Incident Response Playbook Readiness Checker
+================================================
+Organization: Example Organization (synthetic)
+Overall score: 100.0/100 (Ready)
+Control score: 100.0/100
+Scenario coverage: 100.0/100
+
+Playbooks:
+  - pb-prompt_injection [prompt_injection, critical]: 100.0/100
+  - pb-data_poisoning [data_poisoning, critical]: 100.0/100
+  - pb-model_theft_or_extraction [model_theft_or_extraction, critical]: 100.0/100
+  - pb-agent_tool_abuse [agent_tool_abuse, critical]: 100.0/100
+  - pb-sensitive_data_leakage [sensitive_data_leakage, critical]: 100.0/100
+
+Findings (0), ranked:
+  None. Every declared control is present and all required scenarios are covered.

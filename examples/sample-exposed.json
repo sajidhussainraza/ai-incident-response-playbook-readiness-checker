@@ -1,0 +1,35 @@
+{
+  "organization": "Example Organization (synthetic)",
+  "playbooks": [
+    {
+      "id": "pb-prompt-injection",
+      "scenario": "prompt_injection",
+      "criticality": "critical",
+      "incident_owner_named": true,
+      "detection_trigger_defined": true,
+      "containment_steps_documented": false,
+      "evidence_preservation_steps": false,
+      "model_rollback_or_disable_path": true,
+      "escalation_path_defined": true,
+      "tabletop_exercised": false,
+      "communication_template_ready": true,
+      "regulatory_notification_reviewed": false,
+      "post_incident_review_scheduled": false
+    },
+    {
+      "id": "pb-agent-tool-abuse",
+      "scenario": "agent_tool_abuse",
+      "criticality": "high",
+      "incident_owner_named": true,
+      "detection_trigger_defined": false,
+      "containment_steps_documented": true,
+      "evidence_preservation_steps": true,
+      "model_rollback_or_disable_path": false,
+      "escalation_path_defined": false,
+      "tabletop_exercised": false,
+      "communication_template_ready": false,
+      "regulatory_notification_reviewed": false,
+      "post_incident_review_scheduled": true
+    }
+  ]
+}

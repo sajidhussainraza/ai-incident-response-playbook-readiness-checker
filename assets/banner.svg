@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#07182e"/><stop offset="1" stop-color="#0d2b4d"/></linearGradient></defs>
+<rect width="1280" height="320" fill="url(#g)"/>
+<rect x="0" y="0" width="1280" height="10" fill="#f5a623"/>
+<circle cx="1120" cy="80" r="150" fill="none" stroke="#f5a623" stroke-width="3" opacity="0.35"/>
+<circle cx="1120" cy="80" r="95" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.18"/>
+<path d="M70 52 h64" stroke="#f5a623" stroke-width="6" stroke-linecap="round"/>
+<text x="70" y="92" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="bold" fill="#ffffff"><tspan x="70" dy="0">AI Incident Response Playbook</tspan><tspan x="70" dy="62">Readiness Checker</tspan></text>
+<text x="70" y="234" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#f5c15c">Playbooks written for servers will not contain a rogue agent.</text>
+<text x="70" y="288" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#c9d6e8">Sajid Hussain Raza  |  Cyber Legends  |  Dependency-free Python</text>
+</svg>
